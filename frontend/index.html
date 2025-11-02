@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lost & Found Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🔍 Lost & Found Finder</h1>
+    <p>Report lost items or check if someone found yours!</p>
+  </header>
+
+  <main>
+    <!-- Report Form -->
+    <section class="card form-card">
+      <h2>➕ Report an Item</h2>
+      <form id="itemForm">
+        <input type="text" id="title" placeholder="Item Title" required>
+        <textarea id="description" placeholder="Description" required></textarea>
+        <input type="text" id="location" placeholder="Location" required>
+        <input type="date" id="date" required>
+        
+        <select id="category" required>
+          <option value="">Select Category</option>
+          <option value="Electronics">📱 Electronics</option>
+          <option value="Jewelry">💍 Jewelry</option>
+          <option value="Clothing">👕 Clothing</option>
+          <option value="Bags">🎒 Bags</option>
+          <option value="Others">📦 Others</option>
+        </select>
+
+        <input type="file" id="image">
+        <button type="submit" class="btn">Submit</button>
+      </form>
+    </section>
+
+    <!-- Search & Filter -->
+    <section class="card filter-card">
+      <h2>🔍 Search & Filter</h2>
+      <div class="filters">
+        <input type="text" id="searchInput" placeholder="Search items...">
+        <select id="filterCategory">
+          <option value="">All Categories</option>
+          <option value="Electronics">📱 Electronics</option>
+          <option value="Jewelry">💍 Jewelry</option>
+          <option value="Clothing">👕 Clothing</option>
+          <option value="Bags">🎒 Bags</option>
+          <option value="Others">📦 Others</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Items List -->
+    <section class="card items-card">
+      <h2>📋 Reported Items</h2>
+      <div id="itemsList" class="items-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+  <p>Lost & Found Hub</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
